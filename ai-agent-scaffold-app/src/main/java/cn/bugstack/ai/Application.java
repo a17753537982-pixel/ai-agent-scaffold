@@ -9,7 +9,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class Application {
 
     /**
-     * xxxxx
+     * xxxxx
      * @param args
      */
     public static void main(String[] args){
