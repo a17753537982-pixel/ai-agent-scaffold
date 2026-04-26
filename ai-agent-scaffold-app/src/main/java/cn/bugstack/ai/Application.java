@@ -8,6 +8,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @Configurable
 public class Application {
 
+    /**
+     * xxxxx
+     * @param args
+     */
     public static void main(String[] args){
         SpringApplication.run(Application.class);
     }
